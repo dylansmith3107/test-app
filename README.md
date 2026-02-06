@@ -312,9 +312,14 @@ Laravel is perfect for:
 
 
 ### Nene
-- Coordinated team meetings and task distribution via Trello
-- Designed presentation slides covering ORM concepts / routing ect ...
--
+- General project management 
+- Coordinated team meetings and task distribution via Trello 
+- Designed presentation slides covering 
+→intro/agenda
+→about/installation & setup
+→size & structure
+→database setup
+- Individual deep dive on Laravel setup, debugging setup, extensions and tools, and documentation project README
 
 ### Dylan
 - Investigated Blade templating engine and component system
@@ -336,7 +341,9 @@ Laravel is perfect for:
 Since I had no prior experience with PHP, working with Laravel’s documentation was especially eye-opening. The documentation is very well-structured and beginner-friendly, which made learning both the framework and the language much more manageable. At first, the MVC pattern felt abstract, but seeing how Laravel applies it in a clear and consistent way helped the concept make sense. I really enjoyed using features like the ORM and Blade templates, and overall the framework felt intuitive even as a newcomer to PHP. The routing system was particularly impressive and much easier to understand than I expected. This project showed me how important good documentation is and how choosing the right framework can greatly improve the developer experience. If I were to do this project again, I would spend more time exploring the Artisan CLI commands, as they seem like powerful tools for increasing productivity.
 
 ### Nene
-...
+Though I found it a very different style of work I haven’t done in a while so some difficulty with the abstract style of assignment. 
+My ability to independently dive into a topic and discern the most useful resources have sharpened significantly. Laravel is a very intuitive piece of kit that I could see myself working with in the future.
+Post-course, it may well be something I add to my upskill to-do list. Day 1 housekeeping proved instrumental e.g. setting up Trello, group chat and daily schedule/ground rules to ensure that role transitions went smoothly during my absence for half a day. Great collaboration on shared vision, fluidity in the sharing of information, frequent check-ins  and constant communication made it a positive experience and would be happy to be part of this team again in the future.
 
 ### Dylan
 ...
